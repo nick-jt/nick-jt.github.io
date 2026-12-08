@@ -4,13 +4,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nicolas Tricard | Physical AI, Thermal-Fluid Modeling, and Inverse Optics Sensing</title>
+  <title>Nicolas Tricard | Scientific AI, Generative Inverse Problems, and Differentiable Physics</title>
   <meta name="description"
-    content="Nicolas Tricard works at the intersection of physical AI, thermal-fluid modeling, and inverse optics sensing, combining data-driven methods with high-performance computing to recover fields that experiments cannot measure directly.">
-  <meta property="og:title" content="Nicolas Tricard | Physical AI, Thermal-Fluid Modeling, and Inverse Optics Sensing">
+    content="Nicolas Tricard develops scientific AI methods for generative inverse problems, differentiable simulation, and uncertainty-aware inference on GPUs and TPUs.">
+  <meta property="og:title" content="Nicolas Tricard | Scientific AI, Generative Inverse Problems, and Differentiable Physics">
   <meta property="og:description"
-    content="Physical AI, thermal-fluid modeling, and inverse optics sensing at accelerator scale.">
-  <meta property="og:image" content="https://nick-jt.github.io/Tomography.png">
+    content="Scientific machine learning, generative inverse problems, and differentiable physics at accelerator scale.">
+  <meta property="og:image" content="https://nick-jt.github.io/tomography.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nick-jt.github.io/">
   <meta name="twitter:card" content="summary_large_image">
@@ -164,11 +164,6 @@
       font-size: .9rem;
       font-weight: 650;
       text-decoration: underline;
-    }
-
-    .button::after {
-      content: "→";
-      margin-left: 5px;
     }
 
     .button:hover {
@@ -657,7 +652,7 @@
     }
   </style>
   <script
-    type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Nicolas Tricard","url":"https://nick-jt.github.io/","email":"mailto:ntricard@mit.edu","jobTitle":"Ph.D. Candidate in Mechanical Engineering and Computational Science","affiliation":{"@type":"Organization","name":"Massachusetts Institute of Technology"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Massachusetts Institute of Technology"},{"@type":"CollegeOrUniversity","name":"University of Connecticut"}],"knowsAbout":["Physical AI","Scientific machine learning","Thermal-fluid modeling","Reacting flow","Inverse problems","Inverse optics sensing","Optical diagnostics","Radiative transfer","Differentiable simulation","High-performance computing","GPU computing"],"sameAs":["https://github.com/nick-jt","https://www.linkedin.com/in/nick-tricard"]}</script>
+    type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Nicolas Tricard","url":"https://nick-jt.github.io/","email":"mailto:ntricard@mit.edu","jobTitle":"Ph.D. Candidate in Mechanical Engineering and Computational Science","affiliation":{"@type":"Organization","name":"Massachusetts Institute of Technology"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Massachusetts Institute of Technology"},{"@type":"CollegeOrUniversity","name":"University of Connecticut"}],"knowsAbout":["AI for science","Scientific machine learning","Generative inverse problems","Flow matching","Diffusion models","Bayesian inference","Uncertainty quantification","Thermal-fluid modeling","Reacting flow","Inverse problems","Inverse optics sensing","Optical diagnostics","Radiative transfer","Differentiable simulation","High-performance computing","GPU computing"],"sameAs":["https://github.com/nick-jt","https://www.linkedin.com/in/nick-tricard","https://www.alphaxiv.org/@nicolas-tricard","https://scholar.google.com/citations?user=jPl61hUAAAAJ"]}</script>
 </head>
 
 <body>
@@ -672,19 +667,16 @@
     <section class="hero" aria-labelledby="intro-title">
       <div>
         <h1 id="intro-title">Nicolas Tricard</h1>
-        <p class="identity">Ph.D. Candidate, Mechanical Engineering · Massachusetts
+        <p class="identity">Ph.D. Candidate, Mechanical Engineering and Computational Science · Massachusetts
           Institute of Technology</p>
-        <p class="lead">I research at the intersection of physical AI, thermal fluids modeling, and inverse optics
-          sensing. By combining data-driven methods with high-performance computing, I have been able to construct
-          simulation and inference systems that recover what cannot be measured directly and run them at the scale real
-          problems demand.</p>
+        <p class="lead">I develop scientific machine learning methods for generative inverse problems, differentiable simulation, and uncertainty-aware inference. My research combines generative models, Bayesian inference, and physics-based numerical methods to recover physical states from incomplete measurements, with scalable implementations on GPUs and TPUs.</p>
         <p class="identity">Former Google Research simulation researcher · ESSCI Research Fellow (2026–2027) · GE
           Vernova Fellow (2025–2026)</p>
         <div class="actions"><a class="button" href="#work">Selected work</a><a class="button secondary"
             href="#publications">Publications</a></div>
-        <div class="socials"><a href="https://github.com/nick-jt" target="_blank" rel="noopener">GitHub ↗</a><a
-            href="https://www.linkedin.com/in/nick-tricard" target="_blank" rel="noopener">LinkedIn ↗</a><a
-            href="mailto:ntricard@mit.edu">Email</a></div>
+        <div class="socials"><a href="https://github.com/nick-jt" target="_blank" rel="noopener">GitHub</a><a
+            href="https://www.linkedin.com/in/nick-tricard" target="_blank" rel="noopener">LinkedIn</a><a
+            href="mailto:ntricard@mit.edu">Email</a><a href="https://www.alphaxiv.org/@nicolas-tricard" target="_blank" rel="noopener">alphaXiv</a><a href="https://scholar.google.com/citations?user=jPl61hUAAAAJ" target="_blank" rel="noopener">Google Scholar</a></div>
       </div>
       <figure class="hero-figure"><img src="profile.jpg" alt="Nicolas Tricard"></figure>
     </section>
@@ -699,8 +691,28 @@
     <section id="work">
       <div class="section-head">
         <h2>Selected work</h2>
-        <p class="section-intro">Three threads run through my research — physical AI, thermal-fluid modeling, and
-          inverse optics sensing — held together by high-performance computing. Most projects sit in more than one.</p>
+        <p class="section-intro">My research spans generative inverse problems, differentiable physics, and high-performance scientific computing, with applications in computational imaging, fluid mechanics, and materials science.</p>
+      </div>
+      <div class="work-group">
+        <h3 class="group-label">Generative inverse problems &amp; uncertainty quantification</h3>
+        <div class="work-grid">
+          <article class="project">
+            <div class="project-body">
+              <p class="project-meta">MIT · 2026</p>
+              <h3>Selective anchoring for reliable generative reconstruction</h3>
+              <p>Selective anchoring protects measurement-supported image components while diffusion and flow models reconstruct unresolved structure. Under linear-Gaussian measurements, the protected coefficients achieve nominal interval coverage across repeated acquisitions. Evaluated on sparse-view CT, accelerated MRI, and photoacoustic tomography.</p>
+              <div class="project-links"><a href="https://arxiv.org/abs/2611.33331" target="_blank" rel="noopener">Preprint</a></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-body">
+              <p class="project-meta">MIT · 2026</p>
+              <h3>FlowReconBench: accuracy, calibration, and cost</h3>
+              <p>A controlled comparison of classical estimators, neural operators, and generative models across three flow regimes and multiple sensor densities. The benchmark evaluates reconstruction error, uncertainty calibration, spectral fidelity, and computational cost.</p>
+              <div class="project-links"><a href="https://arxiv.org/abs/2611.06912" target="_blank" rel="noopener">Preprint</a></div>
+            </div>
+          </article>
+        </div>
       </div>
       <div class="work-group">
         <h3 class="group-label">Differentiable physics &amp; inverse problems</h3>
@@ -735,22 +747,9 @@
               alt="Velocity field reconstructions from sparse sensors compared across generative and neural-operator baselines">
             <div class="project-body">
               <p class="project-meta">MIT · 2025–present</p>
-              <h3>Digital twins from sparse sensor data</h3>
-              <p>A global–local attention framework that fuses a learned global latent state with local sensor
-                observations to reconstruct and forecast physical fields — including components no sensor observes —
-                with quantified uncertainty with generative flow matching, trained on reacting-flow LES generated in
-                OpenFOAM with detailed
-                chemistry.</p>
-            </div>
-          </article>
-          <article class="project"><img src="reinforcementlearning.png" loading="lazy"
-              alt="Waveform determination feeding a spectrum-matching inference loop of forward operator, discrepancy, gradient, and parameter update">
-            <div class="project-body">
-              <p class="project-meta">MIT · 2026–present</p>
-              <h3>Reinforcement learning design of experiments</h3>
-              <p>Reinforcement learning combined with greedy active learning to decide what measurement to take next,
-                generating custom wavelength-modulation spectroscopy waveforms at roughly 1 ms latency and accelerating
-                information gain 20×–100× over state-of-the-art methods.</p>
+              <h3>Measurement-conditioned generation of physical fields</h3>
+              <p>Global–local attention and functional rectified flow reconstruct physical fields from sparse measurements. The models support prediction at arbitrary spatial coordinates, and stochastic ensembles quantify reconstruction uncertainty.</p>
+              <div class="project-links"><a href="https://arxiv.org/abs/2610.34709" target="_blank" rel="noopener">DMF</a> · <a href="https://arxiv.org/abs/2603.26023" target="_blank" rel="noopener">GLU</a></div>
             </div>
           </article>
         </div>
@@ -765,7 +764,8 @@
               <h3>CUDA Monte Carlo ray tracing for emitting media</h3>
               <p>Led development of a CUDA 3-D forward ray-tracing solver with a line-by-line spectral database,
                 coupled to OpenFOAM. BVH-based parallelization gave a &gt;400× speedup and scaled to 1,500 GPUs on a
-                top-3 supercomputer; later work with Kokkos and MPI addressed the communication bottlenecks.</p>
+                top-3 supercomputer. Later work with Kokkos and MPI addressed communication bottlenecks.</p>
+              <div class="project-links"><a href="https://www.youtube.com/watch?v=FdE_RxQyxDY" target="_blank" rel="noopener">Watch the Kokkos talk</a></div>
             </div>
           </article>
           <article class="project"><img src="lpt_jet_crossflow_particles_corecolors.gif" loading="lazy"
@@ -778,7 +778,7 @@
                 which also surfaced a compiler bug I reported.</p>
               <div class="project-links"><a
                   href="https://github.com/google-research/swirl-lm/tree/main/swirl_lm/physics/lpt" target="_blank"
-                  rel="noopener">Open-source implementation ↗</a></div>
+                  rel="noopener">Open-source implementation</a></div>
             </div>
           </article>
         </div>
@@ -798,10 +798,9 @@
           <div class="tools">JAX · Julia · CUDA · adjoints · Monte Carlo ray tracing · line-by-line spectra</div>
         </article>
         <article class="capability">
-          <h3>Machine learning for physical systems</h3>
-          <p>Attention and diffusion models, generative priors, and reinforcement learning for reconstruction,
-            forecasting, and experiment design under sparse observation.</p>
-          <div class="tools">PyTorch · JAX · Bayesian UQ · neural operators · active learning</div>
+          <h3>Scientific machine learning &amp; generative inference</h3>
+          <p>Flow matching, diffusion, attention, and neural operators for measurement-conditioned generation, posterior inference, reconstruction, and forecasting from incomplete observations.</p>
+          <div class="tools">PyTorch · JAX · generative modeling · Bayesian inference · uncertainty quantification</div>
         </article>
         <article class="capability">
           <h3>High-performance &amp; parallel computing</h3>
@@ -826,7 +825,7 @@
         <li><b>Optical diagnostics</b><span>Hyperspectral and multispectral imaging, FTIR spectroscopy,
             wavelength-modulation spectroscopy, emission tomography, thermal imaging</span></li>
         <li><b>Machine learning</b><span>Attention and diffusion models, physics-informed and differentiable ML,
-            Bayesian inference and uncertainty quantification, reinforcement learning</span></li>
+            flow matching, Bayesian inference, and uncertainty quantification</span></li>
       </ul>
     </section>
     <section id="publications">
@@ -836,53 +835,68 @@
           tomography, scientific machine learning, and accelerated thermal-fluid modeling.</p>
       </div>
       <div class="pubs">
+        <article class="publication"><span class="pub-status">Preprint · 2026</span>
+          <h3>Do Not Let the Prior Heal the Anomaly: Selective Anchoring for Detection from Incomplete Measurements</h3>
+          <p><strong>Tricard, N.</strong>, Brandstätter, S., Chen, J., Chen, Z., Wang, L., Langs, G., &amp; Deng, S. <em>arXiv:2611.33331.</em> <a
+              href="https://arxiv.org/abs/2611.33331" target="_blank" rel="noopener">arXiv</a></p>
+        </article>
+        <article class="publication"><span class="pub-status">Preprint · 2026</span>
+          <h3>FlowReconBench: Accuracy, calibration and cost of learned and classical flow reconstruction from sparse sensors</h3>
+          <p><strong>Tricard, N.</strong>, Wang, L., Chen, J., &amp; Deng, S. <em>arXiv:2611.06912.</em> <a
+              href="https://arxiv.org/abs/2611.06912" target="_blank" rel="noopener">arXiv</a></p>
+        </article>
+        <article class="publication"><span class="pub-status">Preprint · 2026</span>
+          <h3>Sparse Reconstruction by Direct Measurement-to-Field Generation in Function Space</h3>
+          <p>Wang, L., Chen, J., <strong>Tricard, N.</strong>, Chen, Z., Guo, X., &amp; Deng, S. <em>arXiv:2610.34709.</em> <a
+              href="https://arxiv.org/abs/2610.34709" target="_blank" rel="noopener">arXiv</a></p>
+        </article>
         <article class="publication"><span class="pub-status">Invited talk · 2026</span>
           <h3>Multi-GPU Radiative Transport in Participating Media with Kokkos</h3>
-          <p><strong>Tricard, N.</strong> &amp; Deng, S. High Performance Software Foundation Convention, Kokkos user
+          <p><strong>Tricard, N.</strong> High Performance Software Foundation Conference, Kokkos user
             group meeting, Chicago, IL, March 19. <a href="https://www.youtube.com/watch?v=FdE_RxQyxDY" target="_blank"
-              rel="noopener">Watch the talk ↗</a></p>
+              rel="noopener">Watch the talk</a></p>
           <div class="video-embed"><iframe src="https://www.youtube.com/embed/FdE_RxQyxDY?si=N-p828nA92DDqtFC"
               title="Multi-GPU Radiative Transport in Participating Media with Kokkos" loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         </article>
-        <article class="publication"><span class="pub-status">In press · 2026</span>
-          <h3>Uncertainty-Aware Differentiable Spectroscopy for Multi-line Temperature and Multi-Species Tomography in
-            an Ammonia/Methane-Fueled McKenna Burner</h3>
+        <article class="publication"><span class="pub-status">Journal article · 2026</span>
+          <h3>Uncertainty-aware differentiable spectroscopy for multi-line temperature and multi-species tomography in
+            an ammonia/methane-fueled McKenna burner</h3>
           <p><strong>Tricard, N.</strong>, Shanbhogue, S., Cherry, M., Chen, Z., Guerra-Garcia, C., Ghoniem, A., &amp;
-            Deng, S. <em>Proceedings of the Combustion Institute.</em></p>
+            Deng, S. <em>Proceedings of the Combustion Institute</em> 42, 106721. <a
+              href="https://doi.org/10.1016/j.proci.2026.106721" target="_blank" rel="noopener">DOI</a></p>
         </article>
         <article class="publication"><span class="pub-status">Preprint · 2026</span>
-          <h3>3-D representations for hyperspectral flame tomography</h3>
+          <h3>3-D Representations for Hyperspectral Flame Tomography</h3>
           <p><strong>Tricard, N.</strong>, Chen, Z., &amp; Deng, S. <em>arXiv:2603.27832.</em> <a
-              href="https://arxiv.org/abs/2603.27832" target="_blank" rel="noopener">arXiv ↗</a></p>
+              href="https://arxiv.org/abs/2603.27832" target="_blank" rel="noopener">arXiv</a></p>
         </article>
         <article class="publication"><span class="pub-status">Preprint · 2026</span>
-          <h3>GLU: Global-local-uncertainty fusion for scalable spatiotemporal reconstruction and forecasting</h3>
+          <h3>GLU: Global-Local-Uncertainty Fusion for Scalable Spatiotemporal Reconstruction and Forecasting</h3>
           <p>Wang, L., Chen, J., <strong>Tricard, N.</strong>, Chen, Z., &amp; Deng, S. <em>arXiv:2603.26023.</em> <a
-              href="https://arxiv.org/abs/2603.26023" target="_blank" rel="noopener">arXiv ↗</a></p>
+              href="https://arxiv.org/abs/2603.26023" target="_blank" rel="noopener">arXiv</a></p>
         </article>
         <article class="publication"><span class="pub-status">Journal article · 2026</span>
-          <h3>Inlet Conditions and Fuel Effects on Structures in a Backward-Facing Step Combustor</h3>
-          <p><strong>Tricard, N.</strong> &amp; Bojko, B. <em>Journal of Propulsion and Power</em> 42(2), 318–332. <a
-              href="https://doi.org/10.2514/1.B40052" target="_blank" rel="noopener">DOI ↗</a></p>
+          <h3>Inlet Conditions and Fuel Effects on Structures in Backward-Facing Step Combustor</h3>
+          <p><strong>Tricard, N.</strong> &amp; Bojko, B. T. <em>Journal of Propulsion and Power</em> 42(2), 318–332. <a
+              href="https://doi.org/10.2514/1.B40052" target="_blank" rel="noopener">DOI</a></p>
         </article>
         <article class="publication"><span class="pub-status">Journal article · 2025</span>
-          <h3>Hybrid physics-machine learning model for multispecies and temperature inference from FTIR spectra</h3>
+          <h3>Hybrid physics-machine learning model for multispecies and temperature inference from FTIR spectra: Application to ammonia flames</h3>
           <p>Chen, Z., <strong>Tricard, N.</strong>, &amp; Deng, S. <em>Proceedings of the Combustion Institute</em> 41,
-            105811. <a href="https://doi.org/10.1016/j.proci.2025.105811" target="_blank" rel="noopener">DOI ↗</a></p>
+            105811. <a href="https://doi.org/10.1016/j.proci.2025.105811" target="_blank" rel="noopener">DOI</a></p>
         </article>
         <article class="publication"><span class="pub-status">Journal article · 2025</span>
           <h3>Progress in computational methods and mechanistic insights on the growth of carbon nanotubes</h3>
           <p>Wang, L., <strong>Tricard, N.</strong>, Chen, Z., &amp; Deng, S. <em>Nanoscale</em> 17, 11812–11863. <a
-              href="https://doi.org/10.1039/d4nr05487c" target="_blank" rel="noopener">DOI ↗</a></p>
+              href="https://doi.org/10.1039/d4nr05487c" target="_blank" rel="noopener">DOI</a></p>
         </article>
         <article class="publication"><span class="pub-status">Journal article · 2024</span>
           <h3>Optimal parameters of Monte Carlo ray tracing solver with line-by-line spectral database for radiation
             modeling in fire</h3>
-          <p><strong>Tricard, N.</strong>, Fraga, G., &amp; Zhao, X. <em>Proceedings of the Combustion Institute</em>
-            40(1), 105293. <a href="https://doi.org/10.1016/j.proci.2024.105293" target="_blank" rel="noopener">DOI
-              ↗</a></p>
+          <p><strong>Tricard, N.</strong>, Fraga, G. C., &amp; Zhao, X. <em>Proceedings of the Combustion Institute</em>
+            40(1–4), 105293. <a href="https://doi.org/10.1016/j.proci.2024.105293" target="_blank" rel="noopener">DOI</a></p>
         </article>
       </div>
     </section>
@@ -894,7 +908,7 @@
       </div>
       <div class="timeline">
         <article class="entry">
-          <div class="dates">2023–2027</div>
+          <div class="dates">2023–present</div>
           <div>
             <h3>MIT · Ph.D. Researcher in Differentiable Physics and Scientific ML</h3>
             <p>Differentiable simulation, PDE-constrained inverse modeling, and uncertainty-aware learned models for
@@ -944,7 +958,7 @@
           <div class="item">
             <div class="when">2023–2027</div>
             <h3>Massachusetts Institute of Technology</h3>
-            <p>Ph.D., Mechanical Engineering and Computational Science (expected May 2027).</p>
+            <p>Ph.D., Mechanical Engineering and Computational Science (expected 2027).</p>
           </div>
           <div class="item">
             <div class="when">2017–2022</div>
@@ -975,24 +989,16 @@
     <section class="about-contact" id="about">
       <div>
         <h2>About</h2>
-        <p>I am a Ph.D. candidate in Mechanical Engineering and Computational Science at MIT, finishing in 2027. My
-          research sits between three fields that increasingly need each other: physical AI, thermal-fluid modeling,
-          and inverse optics sensing.</p>
-        <p>In practice that means building the solver and the inference method together — CUDA and JAX radiative
-          transfer, adjoint-based PDE-constrained estimation, attention and diffusion models for sparse reconstruction
-          — and then making the whole thing run at the scale the problem actually demands, whether that is 1,500 GPUs
-          on a leadership-class machine or 250 TPU cores at Google Research. Much of it is anchored by real
-          measurements: hyperspectral images, laser spectra, thermocouples and thermal cameras.</p>
-        <p>The applications have been combustion, fire, propulsion, and materials processing, but the methods are
-          general: recovering what you cannot measure directly from what you can.</p>
+        <p>I am a Ph.D. candidate in Mechanical Engineering and Computational Science at MIT (expected 2027). I work on scientific AI, with an emphasis on generative inverse problems, computational imaging, and differentiable physics.</p>
+        <p>I develop inference algorithms alongside the solvers that support them. My work combines flow matching and diffusion with Bayesian inference, adjoint sensitivities, and radiative transfer. I have built scientific solvers that scale to 1,500 GPUs and worked on distributed simulation across 250 TPU cores at Google Research.</p>
+        <p>I use incomplete measurements such as sparse sensors, hyperspectral images, and laser spectra to reconstruct physical fields and quantify uncertainty in imaging, fluid mechanics, and materials science.</p>
       </div>
       <aside class="contact-card" id="contact">
         <h2>Contact</h2>
-        <p>For research and research-engineering roles in scientific computing, differentiable simulation, inverse
-          problems and optical sensing, and machine learning for physical systems:</p>
+        <p>For research and research-engineering roles in AI for science, generative inverse problems, differentiable simulation, and high-performance scientific computing:</p>
         <p><a href="mailto:ntricard@mit.edu">ntricard@mit.edu</a><br><a href="https://github.com/nick-jt"
-            target="_blank" rel="noopener">GitHub ↗</a><br><a href="https://www.linkedin.com/in/nick-tricard"
-            target="_blank" rel="noopener">LinkedIn ↗</a></p>
+            target="_blank" rel="noopener">GitHub</a><br><a href="https://www.linkedin.com/in/nick-tricard"
+            target="_blank" rel="noopener">LinkedIn</a><br><a href="https://www.alphaxiv.org/@nicolas-tricard" target="_blank" rel="noopener">alphaXiv</a><br><a href="https://scholar.google.com/citations?user=jPl61hUAAAAJ" target="_blank" rel="noopener">Google Scholar</a></p>
       </aside>
     </section>
     <footer>© <span id="year"></span> Nicolas Tricard</footer>
